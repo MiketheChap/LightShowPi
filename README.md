@@ -1,4 +1,4 @@
-# LightShowPi
+# LightShowPi Song Loudness Report and Playlist Preparation
 I wanted to equalize the volumes in my LightShowPi playlists. I hoped to minimize complaints by the neighbors (though we haven't had any after ten years of doing our LightShow Pi shows). I also wanted to make sure that my songs didn't have any whitespaces in the names that would cause the playlist generator to error out. This code was created by Claude by Anthropic. I make no promises about the quality of the code or fitness for use in your application.
 
 There are two files. 
